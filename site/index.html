@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavapp - Lavanderia Delivery Premium</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Poupe tempo com o serviço premium de lavandaria delivery da Lavapp. Escolha planos mensais ou serviços avulsos e receba as suas roupas limpas e dobradas em casa.">
+    <link rel="canonical" href="URL_COMPLETA_DO_SEU_SITE_AQUI"> <!-- Substituir pela URL real do site -->
+
+    <!-- Open Graph Tags (para Redes Sociais) -->
+    <meta property="og:title" content="Lavapp - Lavanderia Delivery Premium" />
+    <meta property="og:description" content="Poupe tempo e deixe a Lavapp cuidar das suas roupas. Planos mensais e serviços avulsos com recolha e entrega." />
+    <meta property="og:image" content="URL_DE_UMA_IMAGEM_ATRAENTE_AQUI" /> <!-- Substituir por uma URL de imagem representativa -->
+    <meta property="og:url" content="URL_COMPLETA_DO_SEU_SITE_AQUI" /> <!-- Substituir pela URL real do site -->
+    <meta property="og:type" content="website" />
+
+    <!-- Dados Estruturados (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Lavapp",
+      "description": "Lavanderia Delivery Premium",
+      "url": "URL_COMPLETA_DO_SEU_SITE_AQUI",
+      "priceRange": "$$",
+      "telephone": "+5517996430729"
+    }
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        [tabindex="-1"]:focus { outline: none; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-4">🧺 Lavapp</h1>
+            <p class="text-xl mb-2">Lavanderia Delivery Premium</p>
+            <p class="text-lg opacity-90">Mais tempo para você, menos preocupação com roupas</p>
+        </div>
+    </header>
+
+    <!-- Step Progress Bar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-40" aria-label="Progresso do Pedido">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-center items-center space-x-4 max-w-4xl mx-auto">
+                <!-- Step 1 -->
+                <div class="flex items-center">
+                    <div id="step1-circle" class="w-10 h-10 rounded-full bg-purple-600 text-white flex items-center justify-center font-bold text-sm">1</div>
+                    <div class="ml-3 hidden md:block"><div id="step1-title" class="text-sm font-semibold text-purple-600">Apresentação</div><div class="text-xs text-gray-500">Conheça nossos serviços</div></div>
+                </div>
+                <div class="w-8 h-0.5 bg-gray-300"></div>
+                <!-- Step 2 -->
+                <div class="flex items-center">
+                    <div id="step2-circle" class="w-10 h-10 rounded-full bg-gray-300 text-gray-500 flex items-center justify-center font-bold text-sm">2</div>
+                    <div class="ml-3 hidden md:block"><div id="step2-title" class="text-sm font-semibold text-gray-500">Montar Pedido</div><div class="text-xs text-gray-500">Escolha seus serviços</div></div>
+                </div>
+                <div class="w-8 h-0.5 bg-gray-300"></div>
+                <!-- Step 3 -->
+                <div class="flex items-center">
+                    <div id="step3-circle" class="w-10 h-10 rounded-full bg-gray-300 text-gray-500 flex items-center justify-center font-bold text-sm">3</div>
+                    <div class="ml-3 hidden md:block"><div id="step3-title" class="text-sm font-semibold text-gray-500">Confirmação</div><div class="text-xs text-gray-500">Revise seu pedido</div></div>
+                </div>
+                <div class="w-8 h-0.5 bg-gray-300"></div>
+                <!-- Step 4 -->
+                <div class="flex items-center">
+                    <div id="step4-circle" class="w-10 h-10 rounded-full bg-gray-300 text-gray-500 flex items-center justify-center font-bold text-sm">4</div>
+                    <div class="ml-3 hidden md:block"><div id="step4-title" class="text-sm font-semibold text-gray-500">Enviar</div><div class="text-xs text-gray-500">Finalizar pedido</div></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        <!-- Step 1: Apresentação -->
+        <section id="step1" class="py-16">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">🧺 Bem-vindo à Lavapp!</h2>
+                    <p class="text-xl text-gray-600 mb-8">Escolha como deseja usar nossos serviços</p>
+                    <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                        <article class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                            <div class="text-6xl mb-4">📋</div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">Planos Mensais</h3>
+                            <p class="text-gray-600 mb-6">Assinatura com desconto e comodidade para uso regular</p>
+                            <button onclick="showPlanos()" class="w-full bg-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-purple-700 transition-colors">Ver Planos Mensais</button>
+                        </article>
+                        <article class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                            <div class="text-6xl mb-4">🧼</div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">Serviços Avulsos</h3>
+                            <p class="text-gray-600 mb-6">Pagamento por uso, ideal para necessidades pontuais</p>
+                            <button onclick="showAvulsos()" class="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors">Ver Serviços Avulsos</button>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 2: Montar Pedido - Planos -->
+        <section id="step2-planos" class="py-16 hidden">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">📋 Planos Mensais</h2>
+                    <p class="text-xl text-gray-600">Escolha o plano ideal para sua rotina</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-16">
+                    <article class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                        <h3 class="text-2xl font-bold text-center text-gray-800">Plano SOLO</h3>
+                        <p class="text-gray-600 mt-2 text-center">Ideal para quem mora sozinho</p>
+                        <div class="text-center my-6"><div class="text-4xl font-bold text-purple-600 mb-2">R$ 169,90</div><div class="text-sm text-gray-500">por mês</div></div>
+                        <ul class="space-y-3 mb-8"><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>4 cestos mensais</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Até 8kg por cesto</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Omo + Comfort</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Entrega grátis</li></ul>
+                        <button onclick="selectPlan('SOLO', 169.90)" class="w-full bg-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-purple-700 transition-colors">Escolher SOLO</button>
+                    </article>
+                    <article class="bg-white rounded-xl shadow-lg p-8 card-hover border-4 border-purple-500 relative">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2"><span class="bg-purple-500 text-white px-4 py-2 rounded-full text-sm font-bold">⭐ MAIS POPULAR</span></div>
+                        <h3 class="text-2xl font-bold text-center text-gray-800 mt-4">Plano DUO</h3>
+                        <p class="text-gray-600 mt-2 text-center">Perfeito para casais</p>
+                        <div class="text-center my-6"><div class="text-4xl font-bold text-purple-600 mb-2">R$ 259,90</div><div class="text-sm text-gray-500">por mês</div></div>
+                        <ul class="space-y-3 mb-8"><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>6 cestos mensais</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Até 8kg por cesto</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Omo + Comfort</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Entrega grátis</li><li class="flex items-center text-gray-700"><span class="text-purple-500 mr-3 text-lg">⭐</span>Suporte prioritário</li></ul>
+                        <button onclick="selectPlan('DUO', 259.90)" class="w-full bg-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-purple-700 transition-colors">Escolher DUO</button>
+                    </article>
+                    <article class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                        <h3 class="text-2xl font-bold text-center text-gray-800">Plano INFINITY</h3>
+                        <p class="text-gray-600 mt-2 text-center">Para famílias grandes</p>
+                        <div class="text-center my-6"><div class="text-4xl font-bold text-purple-600 mb-2">R$ 329,90</div><div class="text-sm text-gray-500">por mês</div></div>
+                        <ul class="space-y-3 mb-8"><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>8 cestos mensais</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Até 8kg por cesto</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Omo + Comfort</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Entrega grátis</li><li class="flex items-center text-gray-700"><span class="text-purple-500 mr-3 text-lg">👑</span>Suporte VIP 24h</li></ul>
+                        <button onclick="selectPlan('INFINITY', 329.90)" class="w-full bg-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-purple-700 transition-colors">Escolher INFINITY</button>
+                    </article>
+                </div>
+                
+                <div class="bg-purple-50 rounded-2xl p-8"><h3 class="text-2xl font-bold text-center mb-4 text-gray-800">🎯 Extras para Assinantes</h3><div class="bg-white rounded-lg p-4 mb-6 border-l-4 border-purple-500"><h4 class="font-bold text-gray-800 mb-2">🔄 Ciclos Extras para Assinantes</h4><p class="text-sm text-gray-700 mb-2"><strong>Seu plano:</strong> Já inclui ciclos mensais completos</p><p class="text-sm text-gray-700 mb-2"><strong>Ciclo Extra:</strong> Adicione mais separações por apenas R$ 7,50 (50% OFF!)</p><p class="text-xs text-gray-600"><strong>Exemplo:</strong> Quer separar roupas de bebê das roupas normais? Adicione 1 Ciclo Extra!</p></div><div class="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto"><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Ciclo Extra</h4><div class="text-2xl font-bold text-purple-600 mb-2">R$ 7,50</div><p class="text-sm text-gray-600 mb-2">50% desconto para assinantes</p><p class="text-xs text-gray-500 mb-4">Lavagem separada: brancas, pretas, delicadas ou coloridas. Você entrega separado!</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Ciclo Extra (Plano)')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Ciclo Extra (Plano)" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addExtra('Ciclo Extra (Plano)', 7.50)" class="bg-purple-600 text-white w-8 h-8 rounded-full hover:bg-purple-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Hipoalergênico</h4><div class="text-2xl font-bold text-purple-600 mb-2">R$ 10,00</div><p class="text-sm text-gray-600 mb-4">Para peles sensíveis</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Cuidado Hipoalergênico (Plano)')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Cuidado Hipoalergênico (Plano)" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addExtra('Cuidado Hipoalergênico (Plano)', 10.00)" class="bg-purple-600 text-white w-8 h-8 rounded-full hover:bg-purple-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Tira-Manchas</h4><div class="text-2xl font-bold text-purple-600 mb-2">R$ 14,90</div><p class="text-sm text-gray-600 mb-4">Vanish Oxi Action</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Tratamento Tira-Manchas (Plano)')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Tratamento Tira-Manchas (Plano)" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addExtra('Tratamento Tira-Manchas (Plano)', 14.90)" class="bg-purple-600 text-white w-8 h-8 rounded-full hover:bg-purple-700 flex items-center justify-center">+</button></div></div></div></div>
+                <div class="bg-blue-50 rounded-2xl p-8 mt-16"><h3 class="text-2xl font-bold text-center mb-4 text-gray-800">📦 Opções de Embalagem</h3><p class="text-center text-blue-700 mb-8 font-medium">Proteja e organize suas roupas com nossas embalagens especiais</p><div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto"><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-xl mb-3">Saco Organizador</h4><div class="text-3xl font-bold text-blue-600 mb-3">R$ 15,00</div><p class="text-sm text-gray-600 mb-4">Proteção básica e organização para suas roupas limpas</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Saco Organizador')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Saco Organizador" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Saco Organizador', 15.00)" class="bg-blue-600 text-white w-8 h-8 rounded-full hover:bg-blue-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center border-2 border-blue-500"><div class="flex justify-center mb-2"><span class="bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-bold">⭐ RECOMENDADO</span></div><h4 class="font-bold text-xl mb-3">Embalagem à Vácuo</h4><div class="text-3xl font-bold text-blue-600 mb-3">R$ 25,00</div><p class="text-sm text-gray-600 mb-2">Até <strong>70% de economia de espaço</strong> no seu guarda-roupa!</p><p class="text-xs text-gray-500 mb-4">Proteção máxima contra umidade, poeira e pragas</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Embalagem à Vácuo')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Embalagem à Vácuo" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Embalagem à Vácuo', 25.00)" class="bg-blue-600 text-white w-8 h-8 rounded-full hover:bg-blue-700 flex items-center justify-center">+</button></div></div></div></div>
+
+                <div class="text-center mt-12 space-y-4">
+                    <button onclick="goToStep(3)" class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition-colors">Continuar para Confirmação →</button>
+                    <div><button onclick="switchToAvulsos()" class="text-blue-600 hover:text-blue-800 underline font-medium">🔄 Prefiro Serviços Avulsos</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 2: Montar Pedido - Avulsos -->
+        <section id="step2-avulsos" class="py-16 hidden">
+             <div class="container mx-auto px-4">
+                <div class="text-center mb-12"><h2 class="text-4xl font-bold text-gray-800 mb-4">🧼 Serviços Avulsos</h2><p class="text-xl text-gray-600">Serviços pontuais quando você precisar</p></div>
+                <div class="mb-16"><h3 class="text-2xl font-bold text-center mb-8 text-gray-800">Serviço Base</h3><div class="flex justify-center"><article class="bg-white rounded-xl shadow-lg p-8 card-hover max-w-sm"><h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Cesto Base</h3><div class="text-center mb-6"><div class="text-4xl font-bold text-blue-600">R$ 44,90</div><div class="text-sm text-gray-500">até 8kg</div></div><ul class="space-y-2 mb-6"><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Lavagem completa</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Omo + Comfort</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Secagem controlada</li><li class="flex items-center text-gray-700"><span class="text-green-500 mr-3 text-lg">✓</span>Dobra cuidadosa</li></ul><div class="flex items-center justify-center space-x-3"><button onclick="removeFromCart('Cesto Base')" class="bg-red-500 text-white w-10 h-10 rounded-full hover:bg-red-600 flex items-center justify-center text-lg">-</button><span id="qty-Cesto Base" class="font-bold text-xl min-w-[3rem] text-center">0</span><button onclick="addService('Cesto Base', 44.90)" class="bg-blue-600 text-white w-10 h-10 rounded-full hover:bg-blue-700 flex items-center justify-center text-lg">+</button></div></article></div></div>
+                <div class="bg-orange-50 rounded-2xl p-8 mb-16"><h3 class="text-2xl font-bold text-center mb-4 text-gray-800">Extras para Cesto Base</h3><p class="text-center text-orange-700 mb-4 font-medium">⚠️ Estes serviços precisam de um Cesto Base ou Plano Mensal</p><div class="bg-white rounded-lg p-4 mb-6 border-l-4 border-orange-500"><h4 class="font-bold text-gray-800 mb-2">🔄 Como funcionam os Ciclos Adicionais?</h4><p class="text-sm text-gray-700 mb-2"><strong>Cesto Base:</strong> Inclui 1 ciclo completo (lavar + secar + dobrar)</p><p class="text-sm text-gray-700 mb-2"><strong>Ciclo Adicional:</strong> Cada ciclo extra permite separar um tipo de roupa</p><p class="text-xs text-gray-600"><strong>Exemplo:</strong> Quer lavar coloridas, brancas E pretas separadamente? Precisa de 1 Cesto Base + 2 Ciclos Adicionais (total: 3 ciclos separados)</p></div><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto"><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Ciclo Adicional</h4><div class="text-2xl font-bold text-orange-600 mb-2">R$ 15,00</div><p class="text-sm text-gray-600 mb-2">Lavagem separada completa</p><p class="text-xs text-gray-500 mb-4">Ex: roupas brancas, pretas, delicadas ou coloridas. Você entrega separado, devolvemos separado!</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Ciclo Adicional de Cuidado')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Ciclo Adicional de Cuidado" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Ciclo Adicional de Cuidado', 15.00)" class="bg-orange-600 text-white w-8 h-8 rounded-full hover:bg-orange-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Tira-Manchas</h4><div class="text-2xl font-bold text-orange-600 mb-2">R$ 14,90</div><p class="text-sm text-gray-600 mb-4">Vanish Oxi Action</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Tratamento Tira-Manchas')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Tratamento Tira-Manchas" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Tratamento Tira-Manchas', 14.90)" class="bg-orange-600 text-white w-8 h-8 rounded-full hover:bg-orange-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Hipoalergênico</h4><div class="text-2xl font-bold text-orange-600 mb-2">R$ 15,00</div><p class="text-sm text-gray-600 mb-4">Para peles sensíveis</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Cuidado Hipoalergênico (Cesto)')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Cuidado Hipoalergênico (Cesto)" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Cuidado Hipoalergênico (Cesto)', 15.00)" class="bg-orange-600 text-white w-8 h-8 rounded-full hover:bg-orange-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Passadoria 5 Peças</h4><div class="text-2xl font-bold text-orange-600 mb-2">R$ 19,90</div><p class="text-sm text-gray-600 mb-4">Roupas prontas para usar</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Passadoria: 5 Peças')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Passadoria: 5 Peças" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Passadoria: 5 Peças', 19.90)" class="bg-orange-600 text-white w-8 h-8 rounded-full hover:bg-orange-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Passadoria 10 Peças</h4><div class="text-2xl font-bold text-orange-600 mb-2">R$ 34,90</div><p class="text-sm text-gray-600 mb-4">Com desconto</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Passadoria: 10 Peças')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Passadoria: 10 Peças" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Passadoria: 10 Peças', 34.90)" class="bg-orange-600 text-white w-8 h-8 rounded-full hover:bg-orange-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-lg mb-2">Passadoria 20 Peças</h4><div class="text-2xl font-bold text-orange-600 mb-2">R$ 58,90</div><p class="text-sm text-gray-600 mb-4">Pacote econômico</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Passadoria: 20 Peças')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Passadoria: 20 Peças" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Passadoria: 20 Peças', 58.90)" class="bg-orange-600 text-white w-8 h-8 rounded-full hover:bg-orange-700 flex items-center justify-center">+</button></div></div></div></div>
+                <div><h3 class="text-2xl font-bold text-center mb-8 text-gray-800">✨ Cuidados Especiais</h3><div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto"><article class="bg-white rounded-xl shadow-lg p-6 card-hover"><h3 class="text-lg font-bold text-gray-800 mb-2">Edredom Casal/Queen</h3><div class="text-center mb-4"><div class="text-2xl font-bold text-green-600">R$ 44,90</div></div><p class="text-sm text-gray-600 mb-4">Higienização profunda e cuidadosa</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Edredom/Cobertor (Casal/Queen)')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Edredom/Cobertor (Casal/Queen)" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Edredom/Cobertor (Casal/Queen)', 44.90)" class="bg-green-600 text-white w-8 h-8 rounded-full hover:bg-green-700 flex items-center justify-center">+</button></div></article><article class="bg-white rounded-xl shadow-lg p-6 card-hover"><h3 class="text-lg font-bold text-gray-800 mb-2">Edredom King</h3><div class="text-center mb-4"><div class="text-2xl font-bold text-green-600">R$ 79,90</div></div><p class="text-sm text-gray-600 mb-4">Tratamento premium para peças grandes</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Edredom/Cobertor (King)')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Edredom/Cobertor (King)" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Edredom/Cobertor (King)', 79.90)" class="bg-green-600 text-white w-8 h-8 rounded-full hover:bg-green-700 flex items-center justify-center">+</button></div></article><article class="bg-white rounded-xl shadow-lg p-6 card-hover"><h3 class="text-lg font-bold text-gray-800 mb-2">Jogo de Cama</h3><div class="text-center mb-4"><div class="text-2xl font-bold text-green-600">R$ 39,90</div></div><p class="text-sm text-gray-600 mb-4">Lavagem completa com Omo + Comfort</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Jogo de Cama')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Jogo de Cama" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Jogo de Cama', 39.90)" class="bg-green-600 text-white w-8 h-8 rounded-full hover:bg-green-700 flex items-center justify-center">+</button></div></article><article class="bg-white rounded-xl shadow-lg p-6 card-hover"><h3 class="text-lg font-bold text-gray-800 mb-2">Kit Toalhas</h3><div class="text-center mb-4"><div class="text-2xl font-bold text-green-600">R$ 39,90</div></div><p class="text-sm text-gray-600 mb-4">2 de corpo + 4 de rosto</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Lavagem de Toalhas')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Lavagem de Toalhas" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Lavagem de Toalhas', 39.90)" class="bg-green-600 text-white w-8 h-8 rounded-full hover:bg-green-700 flex items-center justify-center">+</button></div></article></div></div>
+                <div class="bg-blue-50 rounded-2xl p-8 mt-16"><h3 class="text-2xl font-bold text-center mb-4 text-gray-800">📦 Opções de Embalagem</h3><p class="text-center text-blue-700 mb-8 font-medium">Proteja e organize suas roupas com nossas embalagens especiais</p><div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto"><div class="bg-white rounded-lg p-6 text-center"><h4 class="font-bold text-xl mb-3">Saco Organizador</h4><div class="text-3xl font-bold text-blue-600 mb-3">R$ 15,00</div><p class="text-sm text-gray-600 mb-4">Proteção básica e organização para suas roupas limpas</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Saco Organizador')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Saco Organizador" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Saco Organizador', 15.00)" class="bg-blue-600 text-white w-8 h-8 rounded-full hover:bg-blue-700 flex items-center justify-center">+</button></div></div><div class="bg-white rounded-lg p-6 text-center border-2 border-blue-500"><div class="flex justify-center mb-2"><span class="bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-bold">⭐ RECOMENDADO</span></div><h4 class="font-bold text-xl mb-3">Embalagem à Vácuo</h4><div class="text-3xl font-bold text-blue-600 mb-3">R$ 25,00</div><p class="text-sm text-gray-600 mb-2">Até <strong>70% de economia de espaço</strong> no seu guarda-roupa!</p><p class="text-xs text-gray-500 mb-4">Proteção máxima contra umidade, poeira e pragas</p><div class="flex items-center justify-center space-x-2"><button onclick="removeFromCart('Embalagem à Vácuo')" class="bg-red-500 text-white w-8 h-8 rounded-full hover:bg-red-600 flex items-center justify-center">-</button><span id="qty-Embalagem à Vácuo" class="font-bold text-lg min-w-[2rem] text-center">0</span><button onclick="addService('Embalagem à Vácuo', 25.00)" class="bg-blue-600 text-white w-8 h-8 rounded-full hover:bg-blue-700 flex items-center justify-center">+</button></div></div></div></div>
+                
+                <div class="text-center mt-12 space-y-4">
+                    <button onclick="goToStep(3)" class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition-colors">Continuar para Confirmação →</button>
+                    <div><button onclick="switchToPlanos()" class="text-purple-600 hover:text-purple-800 underline font-medium">🔄 Prefiro Planos Mensais</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 3: Confirmação -->
+        <section id="step3" class="py-16 hidden">
+            <div class="container mx-auto px-4 max-w-2xl">
+                <div class="text-center mb-8"><h2 class="text-4xl font-bold text-gray-800 mb-4">✅ Confirmação do Pedido</h2><p class="text-xl text-gray-600">Revise os itens selecionados antes de prosseguir</p></div>
+                <div class="bg-white rounded-2xl shadow-lg p-8"><div id="orderSummary" class="mb-8"><h3 class="text-xl font-semibold mb-6 text-gray-800">📋 Resumo do Pedido</h3><div id="orderItems" class="space-y-3 mb-6"><p class="text-gray-500 text-center py-8 bg-gray-50 rounded-lg">Nenhum item selecionado ainda</p></div><div class="border-t pt-6"><div class="flex justify-between items-center text-2xl font-bold text-purple-600"><span>Total:</span><span id="totalPrice">R$ 0,00</span></div></div></div><div class="flex gap-4"><button onclick="goToStep(2)" class="flex-1 bg-gray-500 text-white py-4 rounded-lg font-bold text-lg hover:bg-gray-600 transition-colors">← Voltar e Editar</button><button onclick="goToStep(4)" class="flex-1 bg-green-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition-colors">Confirmar Pedido →</button></div></div>
+            </div>
+        </section>
+
+        <!-- Step 4: Enviar Formulário -->
+        <section id="step4" class="py-16 hidden">
+            <div class="container mx-auto px-4 max-w-2xl">
+                <div class="text-center mb-8"><h2 class="text-4xl font-bold text-gray-800 mb-4">📱 Finalizar Pedido</h2><p class="text-xl text-gray-600">Preencha seus dados para enviar via WhatsApp</p></div>
+                <div class="bg-white rounded-2xl shadow-lg p-8">
+                    <form id="orderForm" class="space-y-6" novalidate>
+                        <fieldset class="bg-gray-50 p-6 rounded-lg"><legend class="text-lg font-semibold text-gray-800 mb-4">👤 Dados Pessoais</legend><div class="grid md:grid-cols-2 gap-4"><div><label for="customerName" class="block text-sm font-semibold text-gray-700 mb-2">Nome Completo *</label><input type="text" id="customerName" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></div><div><label for="customerPhone" class="block text-sm font-semibold text-gray-700 mb-2">WhatsApp *</label><input type="tel" id="customerPhone" required placeholder="(11) 99999-9999" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></div></div></fieldset>
+                        <fieldset class="bg-gray-50 p-6 rounded-lg"><legend class="text-lg font-semibold text-gray-800 mb-4">📍 Endereço de Coleta</legend><div class="grid gap-4"><div class="grid md:grid-cols-3 gap-4"><div><label for="customerCep" class="block text-sm font-semibold text-gray-700 mb-2">CEP *</label><input type="text" id="customerCep" required placeholder="00000-000" maxlength="9" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"><div id="cepLoading" class="hidden text-sm text-blue-600 mt-1">🔍 Buscando CEP...</div><div id="cepError" class="hidden text-sm text-red-600 mt-1">❌ CEP não encontrado</div></div><div class="md:col-span-2"><label for="customerStreet" class="block text-sm font-semibold text-gray-700 mb-2">Rua/Logradouro *</label><input type="text" id="customerStreet" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></div></div><div class="grid md:grid-cols-3 gap-4"><div><label for="customerNumber" class="block text-sm font-semibold text-gray-700 mb-2">Número *</label><input type="text" id="customerNumber" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></div><div class="md:col-span-2"><label for="customerComplement" class="block text-sm font-semibold text-gray-700 mb-2">Complemento</label><input type="text" id="customerComplement" placeholder="Apto, bloco, casa..." class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></div></div><div class="grid md:grid-cols-2 gap-4"><div><label for="customerNeighborhood" class="block text-sm font-semibold text-gray-700 mb-2">Bairro *</label><input type="text" id="customerNeighborhood" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></div><div><label for="customerCity" class="block text-sm font-semibold text-gray-700 mb-2">Cidade *</label><input type="text" id="customerCity" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></div></div></div></fieldset>
+                        <fieldset class="bg-gray-50 p-6 rounded-lg"><legend class="text-lg font-semibold text-gray-800 mb-4">📅 Agendamento da Coleta</legend><div class="grid md:grid-cols-2 gap-4"><div><label for="pickupDate" class="block text-sm font-semibold text-gray-700 mb-2">Data da Coleta *</label><input type="date" id="pickupDate" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></div><div><label for="pickupShift" class="block text-sm font-semibold text-gray-700 mb-2">Turno *</label><select id="pickupShift" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"><option value="">Selecione o turno</option><option value="manha">🌅 Manhã (8h às 12h)</option><option value="tarde">☀️ Tarde (13h às 17h)</option><option value="noite">🌙 Noite (18h às 22h)</option></select></div></div><div class="mt-3 p-3 bg-blue-100 rounded-lg"><p class="text-sm text-blue-800">⏰ <strong>Importante:</strong> Agendamentos para hoje devem ser feitos com pelo menos 2h30 de antecedência do final do turno escolhido.</p></div></fieldset>
+                        <div><label for="customerNotes" class="block text-sm font-semibold text-gray-700 mb-2">📝 Observações</label><textarea id="customerNotes" rows="3" placeholder="Alguma observação especial sobre seu pedido, endereço ou coleta?" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"></textarea></div>
+                        <button type="submit" class="w-full bg-green-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition-colors flex items-center justify-center"><span class="mr-2">📱</span>Enviar Pedido via WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-4">🧺 Lavapp</h3>
+            <p class="text-xl text-gray-300 mb-2">Lavanderia Delivery Premium</p>
+            <p class="text-gray-400">Mais tempo para você, menos preocupação com roupas</p>
+        </div>
+    </footer>
+
+    <script>
+        // State Management
+        let selectedItems = [];
+        let totalPrice = 0;
+        let currentStep = 1;
+        let selectedServiceType = '';
+
+        // --- CONFIGURAÇÃO ---
+        const LAVAPP_WHATSAPP_NUMBER = '5517996430729';
+
+        // --- NAVEGAÇÃO E LÓGICA DA UI ---
+        function showPlanos() { selectedServiceType = 'planos'; goToStep(2); }
+        function showAvulsos() { selectedServiceType = 'avulsos'; goToStep(2); }
+
+        function goToStep(step) {
+            if ((step === 3 || step === 4) && selectedItems.length === 0) {
+                alert('❌ Por favor, selecione pelo menos um item antes de continuar.');
+                return;
+            }
+            
+            document.querySelectorAll('main > section').forEach(s => s.classList.add('hidden'));
+            
+            currentStep = step;
+            updateProgressBar(step);
+            
+            let focusTarget;
+            let targetSectionId;
+
+            if (step === 1) {
+                targetSectionId = 'step1';
+            } else if (step === 2) {
+                targetSectionId = selectedServiceType === 'planos' ? 'step2-planos' : 'step2-avulsos';
+            } else if (step === 3) {
+                targetSectionId = 'step3';
+                updateOrderSummary();
+            } else if (step === 4) {
+                targetSectionId = 'step4';
+                updateOrderSummary();
+            }
+
+            if (targetSectionId) {
+                const section = document.getElementById(targetSectionId);
+                section.classList.remove('hidden');
+                focusTarget = section.querySelector('h2');
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            if (focusTarget) {
+                focusTarget.setAttribute('tabindex', '-1');
+                focusTarget.focus({ preventScroll: true });
+            }
+        }
+
+        function updateProgressBar(step) {
+            for (let i = 1; i <= 4; i++) {
+                const circle = document.getElementById(`step${i}-circle`);
+                const title = document.getElementById(`step${i}-title`);
+                const isActive = i <= step;
+                circle.className = `w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm ${isActive ? 'bg-purple-600 text-white' : 'bg-gray-300 text-gray-500'}`;
+                if (title) title.className = `text-sm font-semibold ${isActive ? 'text-purple-600' : 'text-gray-500'}`;
+            }
+        }
+        
+        // --- LÓGICA DO CARRINHO ---
+        function selectPlan(planName, price) {
+            selectedItems = selectedItems.filter(item => item.type !== 'plan');
+            selectedItems.push({ type: 'plan', name: `Plano ${planName}`, price: price, quantity: 1 });
+            showSuccessMessage(event.target);
+            updateAllQuantityDisplays();
+        }
+
+        function addExtra(extraName, price) {
+            const existingItem = selectedItems.find(item => item.name === extraName);
+            if (existingItem) { existingItem.quantity++; } 
+            else { selectedItems.push({ type: 'extra', name: extraName, price: price, quantity: 1 }); }
+            showSuccessMessage(event.target);
+            updateQuantityDisplay(extraName);
+        }
+
+        function addService(serviceName, price) {
+            const existingItem = selectedItems.find(item => item.name === serviceName);
+            if (existingItem) { existingItem.quantity++; } 
+            else { selectedItems.push({ type: 'service', name: serviceName, price: price, quantity: 1 }); }
+            showSuccessMessage(event.target);
+            updateQuantityDisplay(serviceName);
+        }
+
+        function removeFromCart(itemName) {
+            const itemIndex = selectedItems.findIndex(item => item.name === itemName);
+            if (itemIndex > -1) {
+                if (selectedItems[itemIndex].quantity > 1) {
+                    selectedItems[itemIndex].quantity--;
+                } else {
+                    selectedItems.splice(itemIndex, 1);
+                }
+                updateQuantityDisplay(itemName);
+            }
+        }
+
+        function removeItem(itemName) {
+            selectedItems = selectedItems.filter(item => item.name !== itemName);
+            updateOrderSummary();
+            updateAllQuantityDisplays();
+        }
+
+        function updateQuantityDisplay(itemName) {
+            const qtyElement = document.getElementById(`qty-${itemName}`);
+            const item = selectedItems.find(item => item.name === itemName);
+            if (qtyElement) qtyElement.textContent = item ? item.quantity : 0;
+        }
+
+        function updateAllQuantityDisplays() {
+            document.querySelectorAll('[id^="qty-"]').forEach(el => el.textContent = '0');
+            selectedItems.forEach(item => updateQuantityDisplay(item.name));
+        }
+
+        function updateOrderSummary() {
+            const orderItems = document.getElementById('orderItems');
+            const totalPriceElement = document.getElementById('totalPrice');
+            
+            if (selectedItems.length === 0) {
+                orderItems.innerHTML = '<p class="text-gray-500 text-center py-8 bg-gray-50 rounded-lg">Nenhum item selecionado ainda</p>';
+                totalPrice = 0;
+            } else {
+                orderItems.innerHTML = selectedItems.map(item => `
+                    <div class="flex justify-between items-center py-3 px-4 bg-gray-50 rounded-lg">
+                        <div>
+                            <span class="font-semibold">${item.name}</span>
+                            ${item.quantity > 1 ? `<span class="text-gray-500 ml-2">x${item.quantity}</span>` : ''}
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="font-bold text-lg">R$ ${(item.price * item.quantity).toFixed(2).replace('.', ',')}</span>
+                            <button onclick="removeItem('${item.name}')" class="text-red-500 hover:text-red-700 text-lg" aria-label="Remover item ${item.name}">
+                                🗑️
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+                totalPrice = selectedItems.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            }
+            totalPriceElement.textContent = `R$ ${totalPrice.toFixed(2).replace('.', ',')}`;
+        }
+
+        function showSuccessMessage(button) {
+            const originalText = button.textContent;
+            button.textContent = '✓ Adicionado!';
+            button.classList.add('bg-green-500', 'cursor-not-allowed');
+            button.disabled = true;
+            setTimeout(() => {
+                button.textContent = originalText;
+                button.classList.remove('bg-green-500', 'cursor-not-allowed');
+                button.disabled = false;
+            }, 1500);
+        }
+
+        function switchToAvulsos() {
+            if (selectedItems.length > 0) if (!confirm('⚠️ Ao trocar, seu pedido atual será limpo. Deseja continuar?')) return;
+            selectedItems = []; totalPrice = 0; updateAllQuantityDisplays(); updateOrderSummary();
+            selectedServiceType = 'avulsos'; goToStep(2);
+        }
+
+        function switchToPlanos() {
+            if (selectedItems.length > 0) if (!confirm('⚠️ Ao trocar, seu pedido atual será limpo. Deseja continuar?')) return;
+            selectedItems = []; totalPrice = 0; updateAllQuantityDisplays(); updateOrderSummary();
+            selectedServiceType = 'planos'; goToStep(2);
+        }
+
+        // --- LÓGICA DO FORMULÁRIO ---
+        document.getElementById('customerCep').addEventListener('input', (e) => {
+            let cep = e.target.value.replace(/\D/g, '');
+            if (cep.length > 5) cep = cep.replace(/^(\d{5})(\d)/, '$1-$2');
+            e.target.value = cep;
+            if (cep.length === 9) searchCep(cep.replace('-', ''));
+        });
+
+        async function searchCep(cep) {
+            const loading = document.getElementById('cepLoading');
+            const error = document.getElementById('cepError');
+            const streetInput = document.getElementById('customerStreet');
+            const neighborhoodInput = document.getElementById('customerNeighborhood');
+            const cityInput = document.getElementById('customerCity');
+
+            loading.classList.remove('hidden');
+            error.classList.add('hidden');
+            
+            try {
+                const response = await fetch(`https://viacep.com.br/ws/${cep}/json/`);
+                if (!response.ok) throw new Error('CEP Inválido');
+                const data = await response.json();
+                if (data.erro) throw new Error('CEP não encontrado');
+                
+                streetInput.value = data.logradouro || '';
+                neighborhoodInput.value = data.bairro || '';
+                cityInput.value = data.localidade || '';
+            } catch (err) {
+                error.classList.remove('hidden');
+                streetInput.value = '';
+                neighborhoodInput.value = '';
+                cityInput.value = '';
+            } finally {
+                loading.classList.add('hidden');
+            }
+        }
+        
+        document.getElementById('customerPhone').addEventListener('input', (e) => {
+            let phone = e.target.value.replace(/\D/g, '').substring(0, 11);
+            if (phone.length > 10) phone = phone.replace(/^(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+            else if (phone.length > 6) phone = phone.replace(/^(\d{2})(\d{4})(\d)/, '($1) $2-$3');
+            else if (phone.length > 2) phone = phone.replace(/^(\d{2})(\d)/, '($1) $2');
+            e.target.value = phone;
+        });
+
+        function initializeDatePicker() {
+            const dateInput = document.getElementById('pickupDate');
+            const today = new Date();
+            dateInput.min = today.toISOString().split('T')[0];
+            const maxDate = new Date(today);
+            maxDate.setDate(maxDate.getDate() + 30);
+            dateInput.max = maxDate.toISOString().split('T')[0];
+        }
+
+        function validatePickupTime() {
+            const date = document.getElementById('pickupDate').value;
+            const shift = document.getElementById('pickupShift').value;
+            if (!date || !shift) return true;
+
+            const selectedDate = new Date(date + 'T12:00:00');
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            selectedDate.setHours(0, 0, 0, 0);
+
+            if (selectedDate.getTime() === today.getTime()) {
+                const now = new Date();
+                const currentHour = now.getHours();
+                const currentMinute = now.getMinutes();
+                let cutoffHour, shiftName;
+                
+                switch(shift) {
+                    case 'manha': cutoffHour = 9; shiftName = 'manhã'; break;
+                    case 'tarde': cutoffHour = 14; shiftName = 'tarde'; break;
+                    case 'noite': cutoffHour = 19; shiftName = 'noite'; break;
+                }
+                
+                if (currentHour > cutoffHour || (currentHour === cutoffHour && currentMinute > 30)) {
+                    alert(`⏰ Não é possível agendar para o turno da ${shiftName} hoje. O prazo mínimo é de 2h30 antes do final do turno.`);
+                    document.getElementById('pickupShift').value = '';
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        document.getElementById('pickupDate').addEventListener('change', validatePickupTime);
+        document.getElementById('pickupShift').addEventListener('change', validatePickupTime);
+
+        document.getElementById('orderForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (!validatePickupTime()) return;
+
+            const requiredFields = [
+                { id: 'customerName', name: 'Nome Completo' },
+                { id: 'customerPhone', name: 'WhatsApp', min: 10 },
+                { id: 'customerCep', name: 'CEP', min: 8 },
+                { id: 'customerStreet', name: 'Rua/Logradouro' },
+                { id: 'customerNumber', name: 'Número' },
+                { id: 'customerNeighborhood', name: 'Bairro' },
+                { id: 'customerCity', name: 'Cidade' },
+                { id: 'pickupDate', name: 'Data da Coleta' },
+                { id: 'pickupShift', name: 'Turno' }
+            ];
+            
+            for (let field of requiredFields) {
+                const element = document.getElementById(field.id);
+                const value = element.value.trim();
+                const cleanValue = value.replace(/\D/g, '');
+
+                if (!value || (field.min && cleanValue.length < field.min)) {
+                    alert(`❌ Por favor, preencha o campo: ${field.name}`);
+                    element.focus();
+                    return;
+                }
+            }
+            
+            const name = document.getElementById('customerName').value;
+            const phone = document.getElementById('customerPhone').value;
+            const address = `${document.getElementById('customerStreet').value}, ${document.getElementById('customerNumber').value}\n${document.getElementById('customerComplement').value ? document.getElementById('customerComplement').value + '\n' : ''}${document.getElementById('customerNeighborhood').value}, ${document.getElementById('customerCity').value}\nCEP: ${document.getElementById('customerCep').value}`;
+            const pickupDate = new Date(document.getElementById('pickupDate').value + 'T00:00:00').toLocaleDateString('pt-BR');
+            const shiftNames = { 'manha': '🌅 Manhã (8h-12h)', 'tarde': '☀️ Tarde (13h-17h)', 'noite': '🌙 Noite (18h-22h)' };
+            const pickupShift = shiftNames[document.getElementById('pickupShift').value];
+            const notes = document.getElementById('customerNotes').value;
+            
+            let message = `*NOVO PEDIDO - LAVAPP*\n\n*Cliente:* ${name}\n*WhatsApp:* ${phone}\n\n*Endereço de Coleta:*\n${address}\n\n*Agendamento:*\nData: ${pickupDate}\nTurno: ${pickupShift}\n\n*ITENS DO PEDIDO:*\n`;
+            selectedItems.forEach(item => { message += `• ${item.name}${item.quantity > 1 ? ` (x${item.quantity})` : ''} - R$ ${(item.price * item.quantity).toFixed(2).replace('.', ',')}\n`; });
+            message += `\n*TOTAL: R$ ${totalPrice.toFixed(2).replace('.', ',')}*\n`;
+            if (notes) message += `\n*Observações:* ${notes}`;
+            
+            const encodedMessage = encodeURIComponent(message);
+            window.open(`https://wa.me/${LAVAPP_WHATSAPP_NUMBER}?text=${encodedMessage}`, '_blank');
+        });
+
+        // --- INICIALIZAÇÃO ---
+        document.addEventListener('DOMContentLoaded', () => {
+            updateOrderSummary();
+            updateAllQuantityDisplays();
+            initializeDatePicker();
+            goToStep(1);
+        });
+    </script>
+</body>
+</html>
+
+
